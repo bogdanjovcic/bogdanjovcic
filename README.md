@@ -1,6 +1,7 @@
 # Hi, I'm Bogdan 👋
 
 Final-year Computer Science student at the Faculty of Electronic Engineering, University of Niš.
+
 Interested in AI/ML and full-stack web development.
 
 ## 🔧 Tech I work with
@@ -10,6 +11,7 @@ TypeScript · Angular (NgRx, RxJS) · NestJS · PostgreSQL · TypeORM · Docker
 
 ### F1 RaceHub
 Web app for F1 prediction leagues: friends predict race podiums, rate races and follow standings.
+
 **Stack:** Angular + NgRx, NestJS, PostgreSQL, Docker, JWT auth
 
 <p>
@@ -31,9 +33,8 @@ Web app for F1 prediction leagues: friends predict race podiums, rate races and 
 
 ### Kom.be (hackathon)
 BlaBlaCar-style platform for van freight transport, built by a 3-person team.
-**My role:** coordination, frontend, design, branding and pitch
 
-![Kom.be screenshot](link-do-slike)
+**My role:** coordination, frontend, design, branding and pitch
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/bogdan-jovcic/) · jovcicbogdan1@gmail.com
