@@ -28,4 +28,4 @@ BlaBlaCar-style platform for van freight transport, built by a 3-person team.
 ![Kom.be screenshot](link-do-slike)
 
 ## 📫 Contact
-[[LinkedIn]([link](https://www.linkedin.com/in/bogdan-jov%C4%8Di%C4%87-b5a27a44b/))]() · jovcicbogdan1@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bogdan-jovcic/) · jovcicbogdan1@gmail.com
